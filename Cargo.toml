@@ -4,6 +4,10 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+efivar = { path = "../SigmaOS-efivar" }
+
+[dev-dependencies]
+tempfile = "3"
 
 [lib]
 name = "sigmaos_secure_boot"
