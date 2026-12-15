@@ -6,7 +6,7 @@ license = "GPL-3.0-or-later"
 description = "SigmaOS secure-boot component"
 
 [dependencies]
-efivar = { path = "../SigmaOS-efivar" }
+efivar = { git = "https://github.com/AaryanSinghChauhan09/SigmaOS-efivar.git", rev = "e8de46437e5d07123bf955c61f1c2bdf30358eaa" }
 
 [dev-dependencies]
 tempfile = "3"
