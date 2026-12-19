@@ -1,6 +1,6 @@
 ---
 name: sigmaos-secure-boot-maintenance
-description: Maintain SigmaOS-secure-boot (system): Secure Boot integration: UEFI shim, signed kernel, lockdown, TPM2
+description: "Maintain SigmaOS-secure-boot (system): Secure Boot integration: UEFI shim, signed kernel, lockdown, TPM2"
 ---
 
 # SigmaOS-secure-boot Maintenance & Parity Skill
