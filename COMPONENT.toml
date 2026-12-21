@@ -7,7 +7,7 @@ description = "Secure Boot integration: UEFI shim, signed kernel, lockdown, TPM2
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-secure-boot"]
 depends_on = []
 
 [maturity]
