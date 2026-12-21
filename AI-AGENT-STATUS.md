@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-secure-boot
 - **Description:** Secure Boot integration: UEFI shim, signed kernel, lockdown, TPM2
-- **Implementation:** Rust crate — 3 source file(s), ~393 LOC
+- **Implementation:** Rust — 4 source file(s), ~403 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
