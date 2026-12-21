@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-secureboot`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-secureboot. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
