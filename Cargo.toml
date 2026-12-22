@@ -3,7 +3,7 @@ name = "sigmaos_secure_boot"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS secure-boot component"
+description = "Secure Boot integration: UEFI shim, signed kernel, lockdown, TPM2"
 
 [dependencies]
 efivar = { git = "https://github.com/AaryanSinghChauhan09/SigmaOS-efivar.git", rev = "e8de46437e5d07123bf955c61f1c2bdf30358eaa" }
