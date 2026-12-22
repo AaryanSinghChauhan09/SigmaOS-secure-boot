@@ -4,7 +4,7 @@ Secure Boot integration: UEFI shim, signed kernel, lockdown, TPM2
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-secure-boot`
 - **Maturity:** Implemented
 - **Language:** rust
 
