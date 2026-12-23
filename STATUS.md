@@ -64,6 +64,15 @@ Architectural and reliability patterns inspired by mature open-source components
 2. Add QEMU/OVMF hardware-in-the-loop and fault-injection tests covering corrupted metadata and partial-write recovery.
 3. Integrate cleanly with `SigmaOS-system` and `SigmaOS-ISO` boot profiles for end-to-end verified boot.
 
+### Debian-Track Readiness (Debian/Mint-style stability)
+
+1. **Shim/MOK model** — Debian Secure Boot uses shim + MOK enrollment,
+   not custom key chains; align signing/verification flows with that
+   model for the trixie edition.
+2. **ISO signing** — detached ISO signatures ship via
+   `SIGMAOS_GPG_KEY_FILE` in `debian-live-build.yml`; keep key custody
+   conventions identical across tracks.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
